@@ -1,0 +1,158 @@
+{
+  "extraction_date": "2025-09-09 21:56:54",
+  "data": {
+    "Clove Dental Oxnard - Puri Dentistry": {
+      "daily": {
+        "production": 113466.0,
+        "adjustments": 2371.0,
+        "write_offs": 61056.47
+      },
+      "weekly": {
+        "production": 567330.0,
+        "adjustments": 11855.0,
+        "write_offs": 305282.35
+      },
+      "monthly": {
+        "production": 131228.5,
+        "adjustments": 3225.8,
+        "write_offs": 70897.32
+      }
+    },
+    "Clove Dental - Beverly Hills": {
+      "daily": {
+        "production": 47740.0,
+        "adjustments": 1200.0,
+        "write_offs": 30505.71
+      },
+      "weekly": {
+        "production": 238700.0,
+        "adjustments": 6000.0,
+        "write_offs": 152528.55
+      },
+      "monthly": {
+        "production": 1050280.0,
+        "adjustments": 26400.0,
+        "write_offs": 671125.62
+      }
+    },
+    "Clove Dental - Encino": {
+      "daily": {
+        "production": 47900.52,
+        "adjustments": 4600.0,
+        "write_offs": 20233.31
+      },
+      "weekly": {
+        "production": 239502.6,
+        "adjustments": 23000.0,
+        "write_offs": 101166.55
+      },
+      "monthly": {
+        "production": 1053811.44,
+        "adjustments": 101200.0,
+        "write_offs": 445333.22
+      }
+    },
+    "Clove Dental - Sherman Oaks": {
+      "daily": {
+        "production": 39541.0,
+        "adjustments": 1500.0,
+        "write_offs": 15741.56
+      },
+      "weekly": {
+        "production": 197705.0,
+        "adjustments": 7500.0,
+        "write_offs": 78707.8
+      },
+      "monthly": {
+        "production": 869902.0,
+        "adjustments": 33000.0,
+        "write_offs": 346314.32
+      }
+    },
+    "Clove Dental - Santa Monica": {
+      "daily": {
+        "production": 35296.0,
+        "adjustments": 79.5,
+        "write_offs": 15909.52
+      },
+      "weekly": {
+        "production": 176480.0,
+        "adjustments": 397.5,
+        "write_offs": 79547.6
+      },
+      "monthly": {
+        "production": 776512.0,
+        "adjustments": 1749.0,
+        "write_offs": 350009.44
+      }
+    },
+    "Clove Dental Ventura - Hillview": {
+      "daily": {
+        "production": 63963.0,
+        "adjustments": 1000.0,
+        "write_offs": 33118.46
+      },
+      "weekly": {
+        "production": 319815.0,
+        "adjustments": 5000.0,
+        "write_offs": 165592.3
+      },
+      "monthly": {
+        "production": 1407186.0,
+        "adjustments": 22000.0,
+        "write_offs": 728606.12
+      }
+    },
+    "Clove Dental - Riverpark": {
+      "daily": {
+        "production": 67297.5,
+        "adjustments": 8112.0,
+        "write_offs": 23309.9
+      },
+      "weekly": {
+        "production": 336487.5,
+        "adjustments": 40560.0,
+        "write_offs": 116549.5
+      },
+      "monthly": {
+        "production": 1480545.0,
+        "adjustments": 178464.0,
+        "write_offs": 512817.8
+      }
+    },
+    "Clove Dental Thousand Oaks-Marin": {
+      "daily": {
+        "production": 70329.0,
+        "adjustments": 3512.5,
+        "write_offs": 30545.32
+      },
+      "weekly": {
+        "production": 351645.0,
+        "adjustments": 17562.5,
+        "write_offs": 152726.6
+      },
+      "monthly": {
+        "production": 1547238.0,
+        "adjustments": 77275.0,
+        "write_offs": 671997.04
+      }
+    },
+    "Clove Dental - Camarillo": {
+      "daily": {
+        "production": 104944.65,
+        "adjustments": 2022.0,
+        "write_offs": 51928.55
+      },
+      "weekly": {
+        "production": 524723.25,
+        "adjustments": 10110.0,
+        "write_offs": 259642.75
+      },
+      "monthly": {
+        "production": 2308782.3,
+        "adjustments": 44484.0,
+        "write_offs": 1142428.1
+      }
+    }
+  }
+}
